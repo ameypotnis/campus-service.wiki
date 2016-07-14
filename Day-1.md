@@ -1,4 +1,3 @@
-## Day 1
 ### Git installation
 1. Install git on your machine [download git](https://git-scm.com/downloads)
 2. Open cmd/terminal and execute following commands
