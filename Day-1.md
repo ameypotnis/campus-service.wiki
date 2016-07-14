@@ -11,12 +11,11 @@ This should create 'campus-service' directory and get latest campus-service appl
 ### Common git commands
 Basic git commands to be executed in c:\campus-service dir (in command prompt) for daily work
 
-1. Get latest code from github
+* Get latest code from github
 ```
 git pull --rebase
 ```
-
-2. Add your changes to local git
+* Add your changes to local git
 ```
 git add <filename>
 ```
@@ -24,13 +23,11 @@ or to add all local changes to git use
 ```
 git add *
 ```
-
-3. Commit these changes to local git using meaningful information message
+* Commit these changes to local git using meaningful information message
 ```
 git commit -m "Meaningful commit message"
 ```
-
-4. Send committed changes to github site
+* Send committed changes to github site
 ```
 git push origin master
 ```
