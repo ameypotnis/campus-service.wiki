@@ -41,3 +41,5 @@ git commit -m "Meaningful commit message"
 ```
 git push origin master
 ```
+
+More information available on [git guide](http://rogerdudler.github.io/git-guide/)
